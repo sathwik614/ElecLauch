@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">ElecLauch</string>
+    <string name="cd_app_icon">App icon for %1$s</string>
+    <string name="cd_eleclauch_logo">ElecLauch logo symbol</string>
+    <string name="cd_volume_button">Adjust volume</string>
+    <string name="cd_settings_button">Open ElecLauch studio settings</string>
+    <string name="cd_search_button">Open Spotlight search</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="search_hint">Search apps, actions, volume…</string>
+    <string name="set_default_launcher">Set as Default Launcher</string>
+    <string name="already_default_launcher">ElecLauch is Default Home</string>
+    <string name="preview_volume_bar">Preview Volume Bar</string>
+    <string name="pick_custom_wallpaper">Pick Photo Wallpaper</string>
+</resources>

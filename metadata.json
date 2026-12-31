@@ -1,0 +1,6 @@
+{
+  "name": "ElecLauch",
+  "description": "Lightweight modern Android launcher with authentic optical Liquid Glass, iPhone-smooth spring animations, custom icon packs, gestures, and custom volume bar styles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
